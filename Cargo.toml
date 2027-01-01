@@ -21,7 +21,7 @@ libc = "0.2.189"
 [target.'cfg(not(target_os = "linux"))'.dependencies]
 ctrlc = { version = "3.5.2", features = ["termination"] }
 # `link-local` keeps fe80:: addresses, often an interface's only IPv6 ones.
-if-addrs = { version = "0.15.0", features = ["link-local"] }
+if-addrs = { version = "0.16.0", features = ["link-local"] }
 
 [profile.release]
 codegen-units = 1
